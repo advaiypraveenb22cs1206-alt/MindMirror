@@ -1,0 +1,8 @@
+opencv-python
+flet
+numpy
+scipy
+tensorflow
+fer
+mtcnn
+pandas
